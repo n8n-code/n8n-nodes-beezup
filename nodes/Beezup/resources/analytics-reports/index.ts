@@ -272,17 +272,7 @@ export const analyticsReportsDescription: INodeProperties[] = [
 			"displayName": "Parameters",
 			"name": "parameters",
 			"type": "string",
-			"default": {
-				"analyticsProductColumnFilters": {
-					"sku": "M1234",
-					"title": "Refrigérateur"
-				},
-				"productColumnsToDisplay": [
-					"4b460e31-3d1f-4117-922d-b159a64ec1d2"
-				],
-				"productState": "All",
-				"reportType": "ByProduct"
-			},
+			"default": "{\"analyticsProductColumnFilters\":{\"sku\":\"M1234\",\"title\":\"Refrigérateur\"},\"productColumnsToDisplay\":[\"4b460e31-3d1f-4117-922d-b159a64ec1d2\"],\"productState\":\"All\",\"reportType\":\"ByProduct\"}",
 			"routing": {
 				"send": {
 					"property": "parameters",

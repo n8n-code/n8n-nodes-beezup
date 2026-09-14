@@ -189,9 +189,7 @@ export const omInvoiceApiSettingsDescription: INodeProperties[] = [
 			"name": "Accept-Encoding",
 			"required": true,
 			"description": "Allows the client to indicate wether it accepts a compressed encoding to reduce traffic size",
-			"default": [
-				null
-			],
+			"default": "[null]",
 			"type": "string",
 			"routing": {
 				"request": {
